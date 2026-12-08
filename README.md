@@ -1,31 +1,6 @@
-```text
-                     .':---:'
-                   .:-=+**ccoc+'
-                 '-=+++***cco##%c:                  milad@github ------------------------------
-               .=*ccccccccccs%%@@%*.                Mode .................. Vibe coding with AI
-              '*cccoooocccccos#%@@@s.               Motto ....... Learn something new every day
-             '*ccccoocccccccoos#%##@s               Why ............ Curiosity, fun and sharing
-             +ccooooooooccoosss##%##@=              Uptime ............ Tinkering since day one
-            'ooccccoooocc*****o##%%%@c
-            :sc+==--+cc*=--==+*co#%@@s-             - Learning --------------------------------
-            -sc=*-:-=css--++:*oc+o%@%s-             Now ......... JavaScript, Chrome Extensions
-            'ssoc***ccs%c****coss#%@oo:             Next ........... Git, open-source workflows
-            'sssssoocos@@scoocc#%#%@%+:             AI.Pair ............................ Claude
-            'ssooocccsos##+*cccs%%%%@=
-             cscc++*::=::===-=+css#@s-:             - About -----------------------------------
-             -ccc::-==**+=-:::***cs%+.c+ -+-.       Languages ................ Persian, English
-            :=++ccoo**ooccoo***+*cs@'.--=*oso*:     Interests ...... Open source, games, pixels
-         .--=--:-*osoc*=+cssc+==co#s.':-+c*c*=c*:.  Style .......... Small tools, built for fun
-       -o%@@@:' ''-csssoosssc+**oc+'':-****csso#ss
-     -s@%#so+:..:'.===+++++***+=::'':-++*=-*s###s*  - Projects --------------------------------
-   -s#o+=::''-:.': **:::::---:::-:':==+*+-+=-=cs#*  ReelPilot ........ Instagram video controls
-  :c+:'''::'':-:':':oo**+===-==-::-=-----:'.-===*s  CineLens ..... Sharper, cinematic web video
- .=''''-::'':-::-::'-oocccc*+-:::::::':-'.':=-=+**
- ''':':-:'':-=''-''::-*so*=:-'''''...-=-:':--:===+  - License ---------------------------------
-.':'''--'':-=:':-''::'':'. =' .'''':==:::::::--:'-  Everything ........... Free and open source
-'':'''-:::--=:'--.'::'..''-= '::::---:::::::-:'':=
-:::'':-':-:--:'-:.:::'':-'+:.::::--:::::::--:'::=-
-```
+<p align="center">
+  <img src="./profile.svg" alt="milad@github: vibe coding with AI, learning something new every day" width="100%">
+</p>
 
 ### Hi, I'm Milad 👋
 
