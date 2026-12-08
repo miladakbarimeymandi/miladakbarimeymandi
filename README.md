@@ -12,11 +12,12 @@ Everything here is a personal hobby, free to use and open source, so anyone can 
 
 | | Project | What it does |
 | --- | --- | --- |
+| <img src="https://raw.githubusercontent.com/miladakbarimeymandi/Deck/main/src/Resources/app/public/icon.png" width="32" alt=""> | [**Deck**](https://github.com/miladakbarimeymandi/Deck) | A free, software-only macro pad for your Mac, with your iPhone as the keys. |
 | <img src="https://raw.githubusercontent.com/miladakbarimeymandi/ReelPilot/main/icons/icon48.png" width="32" alt=""> | [**ReelPilot**](https://github.com/miladakbarimeymandi/ReelPilot) | Seek timeline, playback speed and skip controls for Instagram on the web. [Chrome Web Store](https://chromewebstore.google.com/detail/mhdookfjjbolgndijlichfggbjhnkbca) |
 | <img src="https://raw.githubusercontent.com/miladakbarimeymandi/CineLens/main/icons/icon48.png" width="32" alt=""> | [**CineLens**](https://github.com/miladakbarimeymandi/CineLens) | One-click sharpening and cinematic colour looks for any web video. |
 
 If one of them is useful to you, a ⭐ on the repo helps other people find it.
 
 - 🌱 Learning something new every day
-- 🧩 Sharing what I learn through small browser tools
+- 🧩 Sharing what I learn through small, free tools
 - 🤝 Issues, ideas and pull requests are always welcome
